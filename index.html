@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Firstweeks — Postpartum Recovery Check-ins</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <div class="brand"><span class="mark">✚</span> Firstweeks</div>
+      <div class="navlinks"><a href="docs/PRD.md">PRD</a><a href="docs/OFFICE_HOURS.md">Diagnostic</a><a href="docs/CEO_REVIEW.md">CEO Review</a></div>
+    </nav>
+    <section class="hero-grid">
+      <div>
+        <p class="eyebrow">Day 0–21 postpartum recovery signal</p>
+        <h1>The daily check-in between the discharge pamphlet and the six-week visit.</h1>
+        <p class="lede">Firstweeks gives first-time moms a calm, personalized recovery path while giving practices a safer way to spot symptoms, mood changes, and feeding issues before they become chaotic phone calls.</p>
+        <div class="cta-row"><a class="button" href="docs/GTM.md">View offer ladder</a><a class="button secondary" href="research/notes.md">Source notes</a></div>
+      </div>
+      <div class="phone-card" aria-label="Patient check-in mockup">
+        <div class="phone-top">Day 6 check-in · 72 sec</div>
+        <h3>How is recovery feeling today?</h3>
+        <div class="scale"><button>1</button><button>2</button><button class="active">3</button><button>4</button><button>5</button></div>
+        <label><input type="checkbox" checked> Bleeding is lighter than yesterday</label>
+        <label><input type="checkbox"> Fever or chills</label>
+        <label><input type="checkbox" checked> Feeding pain above normal</label>
+        <label><input type="checkbox"> Feeling unable to sleep even when baby sleeps</label>
+        <div class="guidance">Next: answer 2 feeding questions. Your practice will see a concise summary if anything needs review.</div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="metrics">
+      <article><strong>68%</strong><span>day-14 response target</span></article>
+      <article><strong>&lt;4h</strong><span>urgent flag review SLA</span></article>
+      <article><strong>21 days</strong><span>narrow MVP window</span></article>
+      <article><strong>$2.5k–$7.5k</strong><span>paid pilot range</span></article>
+    </section>
+
+    <section class="dashboard">
+      <div class="section-title"><p class="eyebrow">Practice dashboard mockup</p><h2>One queue for the symptoms that should not wait six weeks.</h2></div>
+      <div class="dash-grid">
+        <div class="panel wide">
+          <h3>Today’s nurse queue</h3>
+          <table>
+            <thead><tr><th>Patient</th><th>Day</th><th>Flag</th><th>Severity</th><th>Status</th></tr></thead>
+            <tbody id="queue"></tbody>
+          </table>
+        </div>
+        <div class="panel">
+          <h3>Recovery cohort</h3>
+          <div class="donut"><span>74%</span></div>
+          <p>Completed today’s check-in by 10:00 AM.</p>
+        </div>
+        <div class="panel">
+          <h3>Top themes</h3>
+          <ul class="themes"><li>Feeding pain ↑</li><li>Sleep deficit stable</li><li>Mood concern: 3 reviews</li><li>Incision questions: 5</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="workflow">
+      <div class="section-title"><p class="eyebrow">Key workflow</p><h2>Profile → check-in → rules → review → visit summary.</h2></div>
+      <div class="steps">
+        <article><span>01</span><h3>Recovery profile</h3><p>Delivery details, feeding method, baseline mood, known risk tags, and practice escalation instructions.</p></article>
+        <article><span>02</span><h3>Adaptive daily check-in</h3><p>Short questions shaped by postpartum day and recovery profile, not a generic content feed.</p></article>
+        <article><span>03</span><h3>Safety rules first</h3><p>Deterministic red-flag routing; AI can summarize but cannot downgrade urgent triggers.</p></article>
+        <article><span>04</span><h3>Clinician handoff</h3><p>Nurse queue plus clean summaries for phone follow-up and six-week visits.</p></article>
+      </div>
+    </section>
+
+    <section class="pricing">
+      <div class="section-title"><p class="eyebrow">Offer ladder</p><h2>Sell the pilot before building the platform.</h2></div>
+      <div class="price-grid">
+        <article><h3>Workflow audit</h3><p class="price">Free / low-cost</p><p>Map postpartum communication gaps and nurse-line pressure.</p></article>
+        <article class="featured"><h3>60-day pilot</h3><p class="price">$2.5k–$7.5k</p><p>Branded daily check-ins, nurse queue, weekly outcomes report.</p></article>
+        <article><h3>Practice subscription</h3><p class="price">$750–$2.5k/mo</p><p>Volume-based postpartum recovery monitoring and exports.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>Built as a public build plan. Read the <a href="docs/ARCHITECTURE.md">architecture</a> and <a href="docs/RISKS.md">risk plan</a>.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
